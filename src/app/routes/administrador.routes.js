@@ -1,6 +1,9 @@
 import React, { Suspense, lazy } from "react";
 import { BrowserRouter, Switch, Route } from "react-router-dom";
 import image from "../../assets/image/logo.png";
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 const Inventory = lazy(() => import("../page/dependent/Inventory/inventory"));
 const InventoryIngredents = lazy(() =>
