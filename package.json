@@ -8,7 +8,7 @@
     "@testing-library/jest-dom": "5.11.10",
     "@testing-library/react": "11.2.6",
     "@testing-library/user-event": "12.8.3",
-    "axios": "^0.22.0",
+    "axios": "^0.36.0",
     "helmet": "^4.6.0",
     "html2pdf.js": "^0.10.1",
     "lazyload": "^2.0.0-rc.2",
